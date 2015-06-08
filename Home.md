@@ -1,1 +1,3 @@
-Welcome to the UatsApp wiki!
+[[Requirements|requirements]]
+
+[[Resources|resources]]
